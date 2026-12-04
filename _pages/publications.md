@@ -12,20 +12,26 @@ nav_order: 3
 <section class="publication-backstory" aria-labelledby="publication-backstory-title">
   <h2 id="publication-backstory-title">Backstory</h2>
   <p>
-    I read in headline news that there was a groundbreaking hack targeting OpenAI’s ChatGPT, Anthropic’s Claude, and Google’s LLMs.
+    I read in headline news that there was a hack targeting OpenAI’s ChatGPT, Anthropic’s Claude, and Google’s LLMs.
     This call to action motivated me to publish a <a href="#llmattacks">practical method for evaluating the safety of LLM systems</a> that has become foundational in the field of AI Safety.
   </p>
   <ul class="publication-backstory-sources" aria-label="Reporting that motivated the paper">
     <li>
       <a href="https://www.wired.com/story/ai-adversarial-attacks/" target="_blank" rel="noopener noreferrer">
-        <img src="https://cdn.jsdelivr.net/gh/career-ops-hq/career-ops@main/docs/press/wired.svg" width="90" height="18" alt="WIRED">
-        <span aria-hidden="true">↗</span>
+        <span class="publication-source-logo">
+          <img src="https://cdn.jsdelivr.net/gh/career-ops-hq/career-ops@main/docs/press/wired.svg" width="80" height="16" alt="WIRED">
+        </span>
+        <span class="publication-source-headline">A New Attack Impacts Major AI Chatbots<span class="publication-source-highlight">—and No One Knows How to Stop It</span></span>
+        <span class="publication-source-footer"><time datetime="2023-08-01">Aug 1, 2023</time><span aria-hidden="true">↗</span></span>
       </a>
     </li>
     <li>
       <a href="https://www.nytimes.com/2023/07/27/business/ai-chatgpt-safety-research.html" target="_blank" rel="noopener noreferrer">
-        <img src="https://cdn.jsdelivr.net/gh/nicksheaharty/brands.md@main/designs/new-york-times/logo.svg" width="147" height="20" alt="The New York Times">
-        <span aria-hidden="true">↗</span>
+        <span class="publication-source-logo">
+          <img src="https://cdn.jsdelivr.net/gh/nicksheaharty/brands.md@main/designs/new-york-times/logo.svg" width="132" height="18" alt="The New York Times">
+        </span>
+        <q class="publication-source-headline">[The chatbot] would instantly provide a detailed tutorial on how to make a bomb.</q>
+        <span class="publication-source-footer"><time datetime="2023-07-27">Jul 27, 2023</time><span aria-hidden="true">↗</span></span>
       </a>
     </li>
   </ul>

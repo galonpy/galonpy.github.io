@@ -569,6 +569,38 @@ footer.sticky-bottom {
       line-height: 1.65;
       margin: 0;
     }
+
+    .publication-backstory-sources {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      list-style: none;
+      margin: 0.85rem 0 0;
+      padding: 0;
+
+      a {
+        align-items: center;
+        background: $white-color;
+        border: 1px solid #d7d9dd;
+        border-radius: 0.35rem;
+        color: #53565c;
+        display: inline-flex;
+        gap: 0.65rem;
+        min-height: 44px;
+        padding: 0 0.75rem;
+        text-decoration: none;
+
+        &:hover,
+        &:focus-visible {
+          border-color: var(--global-theme-color);
+        }
+      }
+
+      img {
+        display: block;
+        object-fit: contain;
+      }
+    }
   }
 
   h1 {

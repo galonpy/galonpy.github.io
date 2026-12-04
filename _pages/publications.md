@@ -12,8 +12,23 @@ nav_order: 3
 <section class="publication-backstory" aria-labelledby="publication-backstory-title">
   <h2 id="publication-backstory-title">Backstory</h2>
   <p>
-    I read in the news that there was a groundbreaking hack targeting OpenAI’s ChatGPT and Google’s LLMs. This call to action motivated me to publish a practical method for evaluating the safety of LLM systems that has become foundational in the field of AI Safety.
+    I read in headline news that there was a groundbreaking hack targeting OpenAI’s ChatGPT, Anthropic’s Claude, and Google’s LLMs.
+    This call to action motivated me to publish a <a href="#llmattacks">practical method for evaluating the safety of LLM systems</a> that has become foundational in the field of AI Safety.
   </p>
+  <ul class="publication-backstory-sources" aria-label="Reporting that motivated the paper">
+    <li>
+      <a href="https://www.wired.com/story/ai-adversarial-attacks/" target="_blank" rel="noopener noreferrer">
+        <img src="https://cdn.jsdelivr.net/gh/career-ops-hq/career-ops@main/docs/press/wired.svg" width="90" height="18" alt="WIRED">
+        <span aria-hidden="true">↗</span>
+      </a>
+    </li>
+    <li>
+      <a href="https://www.nytimes.com/2023/07/27/business/ai-chatgpt-safety-research.html" target="_blank" rel="noopener noreferrer">
+        <img src="https://cdn.jsdelivr.net/gh/nicksheaharty/brands.md@main/designs/new-york-times/logo.svg" width="147" height="20" alt="The New York Times">
+        <span aria-hidden="true">↗</span>
+      </a>
+    </li>
+  </ul>
 </section>
 
 {% bibliography -f {{ site.scholar.bibliography }} %}
